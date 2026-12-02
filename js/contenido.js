@@ -5,13 +5,13 @@ window.CONTENIDO = {
   "version": 4,
   "negocio": {
     "nombre": "TecnoInformática",
-    "lema": "Reparación de PCs y Notebooks a nivel electronico",
+    "lema": "Reparación de PCs y Notebooks a nivel electrónico",
     "descripcion": "Diagnóstico y reparación electrónica de computadoras en Concepción del Uruguay, Entre Ríos.",
     "direccion": "12 de Octubre 1180",
     "ciudad": "Concepción del Uruguay, Entre Ríos",
     "horarios": "Consultá por WhatsApp para coordinar turno.",
     "whatsapp": "3442 419123",
-    "whatsappLink": "https://wa.me/543442419123",
+    "whatsappLink": "https://wa.me/5493442419123",
     "instagram": "@tecnoinformatica_",
     "instagramLink": "https://www.instagram.com/tecnoinformatica_/",
     "youtube": "@tecnoinformatica_cdelu",
@@ -63,7 +63,7 @@ window.CONTENIDO = {
     "diferenciales": [
       {
         "etiqueta": "Diagnóstico",
-        "titulo": "Se busca la falla, ",
+        "titulo": "Se busca la falla",
         "texto": "El cambio de módulos completos es el último recurso. Primero se mide, se compara contra el esquemático y se localiza el componente que falló."
       },
       {
@@ -475,7 +475,7 @@ window.CONTENIDO = {
     "tituloPestana": "Para técnicos y talleres | TecnoInformática",
     "metaDescripcion": "Servicio de diagnóstico y reparación a nivel componente para técnicos y talleres que derivan casos complejos: no enciende, sin video, cortocircuitos. Trabajo discreto, tu cliente no se entera.",
     "titulo": "Para técnicos y talleres",
-    "intro": "¿Te quedaste sin diagnóstico en un equipo? Me ocupo de la parte de placa(electrónica) y vos seguís siendo el contacto de tu cliente.",
+    "intro": "¿Te quedaste sin diagnóstico en un equipo? Me ocupo de la parte de placa (electrónica) y vos seguís siendo el contacto de tu cliente.",
     "bloques": [
       {
         "titulo": "Qué recibo",
@@ -483,7 +483,7 @@ window.CONTENIDO = {
       },
       {
         "titulo": "Con qué trabajo",
-        "texto": "Multímetro, fuente de Laboratorio,Osciloscopio,microscopio...y mas."
+        "texto": "Multímetro, fuente de laboratorio, osciloscopio, microscopio y más."
       },
       {
         "titulo": "Discreción",
