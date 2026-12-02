@@ -138,6 +138,7 @@ p { margin: 0 0 1rem; }
 }
 .menu a:hover { color: var(--texto); }
 .menu a.activo { color: var(--texto); border-bottom-color: var(--naranja); }
+.menu a.boton, .menu a.boton:hover { color: #05080d; }
 
 .boton {
   display: inline-flex;
