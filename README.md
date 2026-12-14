@@ -1,6 +1,7 @@
 # tecnoinformatica-cdu.com.ar
 
-Sitio estático de TecnoInformática. HTML, CSS y JavaScript puro, sin build ni dependencias.
+Sitio de TecnoInformática. HTML, CSS y JavaScript puro, sin build. Las páginas son estáticas;
+la tienda usa dos funciones de Vercel en `api/` y la red de técnicos y el seguimiento usan Supabase.
 
 ## Estructura
 
@@ -10,6 +11,16 @@ servicios.html    catálogo de servicios
 taller.html       quiénes somos y galería
 tienda.html       repuestos (se puede desactivar)
 contacto.html     datos, preguntas frecuentes
+empresas.html     servicio para empresas
+marcas.html       servicio para marcas y distribuidores
+tecnicos.html     derivaciones de técnicos colegas
+presupuesto.html  pedido de presupuesto
+seguimiento.html  estado de una reparación (Supabase)
+red.html, puntos.html, tecnico.html, acceso.html, panel.html  red de técnicos (Supabase)
+producto.html, carrito.html  tienda
+404.html          página para direcciones que no existen
+api/              catálogo de la tienda desde una planilla de Google y pago con Mercado Pago
+supabase/         SQL de las tablas de la red y el seguimiento
 admin.html        editor de contenido, no se indexa
 js/contenido.js   todo el texto y las fotos del sitio
 js/sitio.js       arma las páginas a partir del contenido
@@ -42,9 +53,12 @@ la edición desde un `contenido.js` que ya está publicado.
 
 En la pestaña Negocio del editor:
 
-- **Tienda**: publica `tienda.html` y la agrega al menú. Viene apagada.
+- **Tienda**: publica `tienda.html` y la agrega al menú. Los productos salen de la planilla de
+  Google cuyo link CSV va en la variable `CATALOGO_CSV_URL` de Vercel. Mercado Pago se activa
+  cargando `MP_ACCESS_TOKEN`; sin esa variable, los pedidos van por WhatsApp.
 - **Galería del taller**: fotos en la página El taller.
-- **Consulta de estado**: buscador de órdenes. Necesita el endpoint.
+- **Seguimiento**: la página `seguimiento` consulta el estado en Supabase con el número de orden
+  y el teléfono del cliente.
 
 ## Fotos
 
@@ -52,12 +66,11 @@ Dos caminos. Subirlas desde el editor (quedan adentro de `contenido.js`, cómodo
 engorda el archivo) o copiarlas en `img/` y escribir la ruta, por ejemplo `img/banco.jpg`.
 Para muchas fotos, el segundo.
 
-## Consulta de estado de reparación
+## Horarios
 
-En Contacto → Consulta de estado, cargá la URL de tu endpoint usando `{orden}` donde va
-el número, por ejemplo `https://api.tecnoinformatica-cdu.com.ar/orden/{orden}`.
-El sitio espera un JSON con un campo `estado`. El endpoint tiene que responder con CORS
-habilitado para el dominio.
+El texto de horarios está en la pestaña Negocio del editor (`negocio.horarios`). Cuando haya
+horarios fijos, conviene cargarlos ahí, en los datos estructurados de `index.html`
+(`openingHoursSpecification`) y en el perfil de empresa de Google, iguales en los tres.
 
 ## Publicar
 

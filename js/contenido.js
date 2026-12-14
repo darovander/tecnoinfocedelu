@@ -48,7 +48,8 @@ window.CONTENIDO = {
     "metaDescripcion": "Servicio técnico de notebooks y PCs en Concepción del Uruguay, para particulares y empresas. Reparación a nivel placa: no enciende, sin video, no carga, soldadura SMD.",
     "hero": {
       "etiqueta": "Taller de reparaciones electrónicas",
-      "titulo": "Cuando el equipo no enciende, nosotros lo solucionamos.",
+      "titulo": "Reparación de notebooks y PCs en Concepción del Uruguay",
+      "subtitulo": "Cuando el equipo no enciende, nosotros lo solucionamos.",
       "texto": "Reparamos la falla en el circuito: no encendido, sin video, no carga, fuentes y componentes SMD. Diagnóstico con multímetro, fuente de banco, esquemático y boardview antes de tocar nada.",
       "botonPrimario": "Consultar por WhatsApp",
       "botonSecundario": "Ver servicios",

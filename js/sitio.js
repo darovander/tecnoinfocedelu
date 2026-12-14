@@ -522,6 +522,7 @@
     var interno = el("div", "hoja-contenido");
     interno.appendChild(el("div", "etiqueta", d.hero.etiqueta));
     interno.appendChild(el("h1", null, d.hero.titulo));
+    if (d.hero.subtitulo) interno.appendChild(el("p", "hoja-subtitulo", d.hero.subtitulo));
     interno.appendChild(el("p", "hoja-texto", d.hero.texto));
 
     var acciones = el("div", "hoja-acciones");

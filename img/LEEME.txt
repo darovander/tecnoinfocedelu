@@ -9,7 +9,7 @@ Dos formas de usarlas:
    Cómodo, pero engorda el archivo. Sirve para pocas fotos.
 
 2. Copiar los archivos en esta carpeta y escribir la ruta en admin.html,
-   por ejemplo: img/banco-de-trabajo.jpg
+   por ejemplo: img/banco-de-trabajo.webp
    Es lo recomendado si vas a cargar muchas fotos o si son pesadas.
 
 Nombres sin espacios ni acentos. Formato jpg o webp, ancho maximo 1600 px.

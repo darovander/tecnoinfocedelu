@@ -221,6 +221,14 @@ p { margin: 0 0 1rem; }
 .hoja-contenido > *:nth-child(3) { animation-delay: 0.16s; }
 .hoja-contenido > *:nth-child(4) { animation-delay: 0.24s; }
 .hoja h1 { margin-bottom: 20px; }
+.hoja h1 + .hoja-subtitulo { margin-top: -6px; }
+.hoja-subtitulo {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  font-weight: 600;
+  color: var(--naranja);
+  margin-bottom: 16px;
+}
 .hoja-texto {
   font-size: 1.12rem;
   color: var(--texto-medio);

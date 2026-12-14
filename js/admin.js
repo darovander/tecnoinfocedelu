@@ -123,6 +123,7 @@
           campos: [
             ["inicio.hero.etiqueta", "Etiqueta chica", "texto"],
             ["inicio.hero.titulo", "Título principal", "area"],
+            ["inicio.hero.subtitulo", "Frase debajo del título", "area"],
             ["inicio.hero.texto", "Texto de portada", "area"],
             ["inicio.hero.botonPrimario", "Botón principal", "texto"],
             ["inicio.hero.botonSecundario", "Botón secundario", "texto"],
